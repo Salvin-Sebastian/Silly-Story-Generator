@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Silly Story Generator</title>
+  <meta name="description" content="A fun and dynamic app that generates random silly stories.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card glassmorphism">
+      <header>
+        <h1>Silly Story Generator</h1>
+        <p>Enter a name, choose your locale, and let the magic happen! ✨</p>
+      </header>
+
+      <div class="controls">
+        <div class="input-group">
+          <label for="customname">Custom Name:</label>
+          <input id="customname" type="text" placeholder="e.g. Bob">
+        </div>
+
+        <div class="radio-group">
+          <label class="radio-container">
+            <input id="us" type="radio" name="ukus" value="us" checked>
+            <span class="radio-checkmark"></span>
+            US
+          </label>
+          <label class="radio-container">
+            <input id="uk" type="radio" name="ukus" value="uk">
+            <span class="radio-checkmark"></span>
+            UK
+          </label>
+        </div>
+
+        <button class="generate-btn">Generate Random Story</button>
+      </div>
+
+      <div class="output-container">
+        <p class="story"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
